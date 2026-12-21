@@ -1,0 +1,6 @@
+{
+  "name": "Voice Recorder AI",
+  "description": "High-quality offline-first voice recorder with live waveform visualization, multi-language AI transcription, summaries, notes, translation, and private on-device storage.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
